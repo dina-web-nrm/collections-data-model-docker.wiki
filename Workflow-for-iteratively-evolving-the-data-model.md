@@ -1,4 +1,4 @@
-## Instructions / Workflow for making a change in the data model
+# Instructions / Workflow for making a change in the data model
 
 - First express the intended change as an issue at GitHub, for example "fix some typos in the schema and refactor the taxonomy tables":
 
