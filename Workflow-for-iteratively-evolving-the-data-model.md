@@ -13,9 +13,12 @@
 ```
 
 - Using Liquibase, express the database schema change:
-  + Express the change, a changeset,  in a changelog-file or in the changelog-file
+  + Express the change, a changeset,  in a specific changelog-file or in 'the changelog-file'
+  + [Structure](http://www.liquibase.org/documentation/include.html) : You can have one or many changelog-files, they are referenced from a ‘master’-changelog-file.
   + A changeset should be very simple, should only do one thing (‘atomic’)
-  + Update the schema, run liquibase.
+  + Update the schema, run 'liquibase update'.
   + Did your update work? Did it not work? If it did work, push your branch to GitHub.
+
+
 
 - Push your branch to GitHub for peer review and acceptance
