@@ -16,5 +16,6 @@
   + Express the change, a changeset,  in a changelog-file or in the changelog-file
   + A changeset should be very simple, should only do one thing (‘atomic’)
   + Update the schema, run liquibase.
+  + Did your update work? Did it not work? If it did work, push your branch to GitHub.
 
 - Push your branch to GitHub for peer review and acceptance
