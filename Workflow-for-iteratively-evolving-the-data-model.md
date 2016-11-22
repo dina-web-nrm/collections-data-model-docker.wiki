@@ -1,3 +1,5 @@
+> Basic Inspiration for workflow comes from ["GitHub Flow"](https://guides.github.com/introduction/flow/index.html)
+
 - First express the intended change as an issue in GitHub, for example "fix some typos in the schema and refactor the taxonomy tables, this is important because of [put reasons here]":
 
 ```code
